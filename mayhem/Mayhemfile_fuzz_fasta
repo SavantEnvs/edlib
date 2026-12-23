@@ -1,0 +1,9 @@
+project: savantenvs/edlib
+target: fuzz_fasta
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fasta/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fasta
+    libfuzzer: true
+    timeout: 5
